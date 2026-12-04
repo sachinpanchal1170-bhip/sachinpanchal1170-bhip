@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="434" viewBox="0 0 840 434" role="img" aria-labelledby="tt td">
+<title id="tt">Terminal introduction</title>
+<desc id="td">$ whoami — Sachin Panchal, frontend developer, Gandhinagar, India. $ cat focus.txt — responsive UIs, Shopify storefronts, AI-assisted automation. $ git log --oneline -2 — "fix: final fix (for real this time)", "fix: final fix".</desc>
+<style>
+text{font:400 23px ui-monospace,'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace}
+.pr{fill:#34D399;font-weight:600}.dim{fill:#8391AD}.path{fill:#3B82F6}
+.cmd{fill:#E6EDF7}.out{fill:#8391AD}.hash{fill:#FBBF24}
+.ttl{font:500 19px ui-monospace,'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace;fill:#8391AD}
+.blink{animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}@keyframes show{from{opacity:0}to{opacity:1}}
+.ty0{animation:ty0 0.33s steps(6,end) 0.25s both}@keyframes ty0{from{width:0}to{width:82.80000000000001px}}.l0{animation:show .01s linear 0.00s both}.l1{animation:show .01s linear 0.93s both}.ty2{animation:ty2 0.71s steps(13,end) 1.43s both}@keyframes ty2{from{width:0}to{width:179.4px}}.l2{animation:show .01s linear 1.18s both}.l3{animation:show .01s linear 2.50s both}.l4{animation:show .01s linear 2.75s both}.ty5{animation:ty5 1.10s steps(20,end) 3.25s both}@keyframes ty5{from{width:0}to{width:276px}}.l5{animation:show .01s linear 3.00s both}.l6{animation:show .01s linear 4.70s both}.l7{animation:show .01s linear 4.95s both}.l8{animation:show .01s linear 5.20s both}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.caret{transform:translateX(var(--end,0px))}}
+</style>
+<rect x="1" y="1" width="838" height="432" rx="18" fill="#070B14" stroke="#1A2440" stroke-width="2"/>
+<path d="M1 19a18 18 0 0 1 18-18h802a18 18 0 0 1 18 18v29H1z" fill="#0C1324"/>
+<line x1="1" y1="48" x2="839" y2="48" stroke="#1A2440"/>
+<circle cx="28" cy="25" r="7" fill="#F87171"/><circle cx="52" cy="25" r="7" fill="#FBBF24"/><circle cx="76" cy="25" r="7" fill="#34D399"/>
+<text x="420" y="31" text-anchor="middle" class="ttl">sachin@github — zsh</text>
+<g class="l0"><text x="36" y="96" class="pr">sachin@github<tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$</tspan></text><g clip-path="url(#c0)"><text x="270.6" y="96" class="cmd" textLength="82.80000000000001" lengthAdjust="spacingAndGlyphs">whoami</text></g><clipPath id="c0"><rect class="ty0" x="270.6" y="72" width="82.80000000000001" height="32"/></clipPath></g><text x="36" y="134" class="l1 out">Sachin Panchal · frontend developer · Gandhinagar, IN</text><g class="l2"><text x="36" y="172" class="pr">sachin@github<tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$</tspan></text><g clip-path="url(#c2)"><text x="270.6" y="172" class="cmd" textLength="179.4" lengthAdjust="spacingAndGlyphs">cat focus.txt</text></g><clipPath id="c2"><rect class="ty2" x="270.6" y="148" width="179.4" height="32"/></clipPath></g><text x="36" y="210" class="l3 out">responsive UIs · Shopify storefronts</text><text x="36" y="248" class="l4 out">AI-assisted automation</text><g class="l5"><text x="36" y="286" class="pr">sachin@github<tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$</tspan></text><g clip-path="url(#c5)"><text x="270.6" y="286" class="cmd" textLength="276" lengthAdjust="spacingAndGlyphs">git log --oneline -2</text></g><clipPath id="c5"><rect class="ty5" x="270.6" y="262" width="276" height="32"/></clipPath></g><text x="36" y="324" class="l6 out"><tspan class="hash">c0ffee1</tspan> fix: final fix (for real this time)</text><text x="36" y="362" class="l7 out"><tspan class="hash">c0ffee0</tspan> fix: final fix</text><g class="l8"><text x="36" y="400" class="pr">sachin@github<tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$</tspan></text><rect x="272.6" y="380" width="13" height="26" fill="#22D3EE" class="blink"/></g>
+</svg>
